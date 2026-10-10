@@ -5795,3 +5795,35 @@ html {
     }
 
 }
+
+
+
+/* Professional documents library added for portfolio update */
+.professional-documents { margin-top: 2.5rem; padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid rgba(148,163,184,.22); border-radius: 1.25rem; background: rgba(15,23,42,.28); }
+.professional-documents-heading { margin-bottom: 1.25rem; }
+.professional-documents-heading h3 { margin: .4rem 0; font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
+.professional-documents-heading p { max-width: 720px; opacity: .78; line-height: 1.7; }
+.document-filters { display:flex; flex-wrap:wrap; gap:.6rem; margin:1.2rem 0 1.5rem; }
+.document-filter { border:1px solid rgba(148,163,184,.35); border-radius:999px; padding:.65rem 1rem; background:transparent; color:inherit; cursor:pointer; font:inherit; }
+.document-filter.active, .document-filter:hover { background:linear-gradient(110deg,#06b6d4,#8b5cf6); color:white; border-color:transparent; }
+.document-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.document-card { min-width:0; border:1px solid rgba(148,163,184,.22); border-radius:1rem; overflow:hidden; background:rgba(15,23,42,.48); display:flex; flex-direction:column; }
+.document-thumb { width:100%; aspect-ratio: 4 / 3; display:block; object-fit:contain; background:#f8fafc; padding:.35rem; }
+.document-card-content { padding:1rem; display:flex; flex-direction:column; align-items:flex-start; gap:.55rem; flex:1; }
+.document-type { font-size:.72rem; text-transform:uppercase; letter-spacing:.09em; opacity:.72; }
+.document-card h4 { margin:0; font-size:1rem; line-height:1.45; }
+.document-card p { margin:0; font-size:.88rem; line-height:1.55; opacity:.78; }
+.document-actions { display:flex; flex-wrap:wrap; gap:.55rem; margin-top:auto; padding-top:.35rem; }
+.document-action { display:inline-flex; align-items:center; justify-content:center; gap:.35rem; padding:.55rem .75rem; border-radius:.65rem; border:1px solid rgba(148,163,184,.35); text-decoration:none; color:inherit; font-size:.84rem; cursor:pointer; background:transparent; }
+.document-action.primary { background:linear-gradient(110deg,#06b6d4,#8b5cf6); color:#fff; border-color:transparent; }
+.document-card[hidden] { display:none !important; }
+.document-modal { position:fixed; inset:0; z-index:99999; display:none; align-items:center; justify-content:center; padding:1.5rem; }
+.document-modal.open { display:flex; }
+.document-modal-backdrop { position:absolute; inset:0; background:rgba(2,6,23,.88); }
+.document-modal-panel { position:relative; z-index:1; width:min(1100px,100%); max-height:92vh; overflow:auto; background:#fff; border-radius:1rem; padding:1rem; display:flex; flex-direction:column; align-items:center; }
+.document-modal-panel img { display:block; max-width:100%; max-height:78vh; object-fit:contain; }
+.document-modal-close { align-self:flex-end; margin-bottom:.5rem; border:0; border-radius:.5rem; padding:.5rem .8rem; background:#111827; color:#fff; cursor:pointer; }
+.certificate-card .certificate-preview img { object-fit:contain; }
+@media (max-width: 900px) { .document-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width: 560px) { .document-grid { grid-template-columns:1fr; } .professional-documents { padding:1rem; } .document-modal { padding:.5rem; } }
+

@@ -23,7 +23,10 @@ document.addEventListener("DOMContentLoaded", () => {
             "assets/images/certificates/adbi/ai-for-social-impact.png",
 
         "cybersecurity-fundamentals":
-            "assets/images/certificates/adbi/cybersecurity.png"
+            "assets/images/certificates/adbi/cybersecurity.png",
+
+        "coursera-teaching-learning":
+            "assets/documents/courses/coursera-foundations-teaching-learning.png"
     };
 
 
